@@ -1,7 +1,7 @@
 // TBAInterface functions to pull data from TheBlueAlliance.com
 var teams = null;
 var schedule = null;
-var authKey = "uTHeEfPigDp9huQCpLNkWK7FBQIb01Qrzvt4MAjh9z2WQDkrsvNE77ch6bOPvPb6";
+var authKey = "jiYwhwnmCLRt6uw4dH5zAUgQWOvejKZekNfKhuXv1MBhEGIUT2jFGc2vY53YW93T";
 /**
  * Get list of teams in event
  *
